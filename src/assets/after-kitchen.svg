@@ -1,0 +1,40 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="60" x2="1090" y2="830" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7F0F6"/>
+      <stop offset="1" stop-color="#DCE7ED"/>
+    </linearGradient>
+    <linearGradient id="cabinet" x1="190" y1="150" x2="1030" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F0ECE4"/>
+    </linearGradient>
+    <linearGradient id="island" x1="360" y1="430" x2="840" y2="740" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F4ED"/>
+      <stop offset="1" stop-color="#E8DDCD"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect x="90" y="90" width="1020" height="720" rx="54" fill="#F8F4ED"/>
+  <rect x="140" y="124" width="920" height="170" rx="28" fill="url(#cabinet)"/>
+  <rect x="170" y="152" width="390" height="110" rx="18" fill="#E9F2F7"/>
+  <rect x="590" y="152" width="420" height="110" rx="18" fill="#0F172A" fill-opacity="0.92"/>
+  <rect x="610" y="173" width="380" height="12" rx="6" fill="#D07B44"/>
+  <rect x="610" y="204" width="300" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.5"/>
+  <rect x="140" y="314" width="920" height="160" rx="30" fill="#D8E3EA"/>
+  <rect x="180" y="340" width="240" height="100" rx="20" fill="#F8F4ED"/>
+  <rect x="440" y="340" width="240" height="100" rx="20" fill="#FFFFFF"/>
+  <rect x="700" y="340" width="320" height="100" rx="20" fill="#F8F4ED"/>
+  <rect x="250" y="372" width="140" height="12" rx="6" fill="#D07B44"/>
+  <rect x="506" y="372" width="140" height="12" rx="6" fill="#D07B44"/>
+  <rect x="760" y="372" width="200" height="12" rx="6" fill="#0F172A" fill-opacity="0.28"/>
+  <rect x="280" y="510" width="640" height="180" rx="38" fill="url(#island)"/>
+  <rect x="322" y="548" width="250" height="94" rx="22" fill="#FFFFFF"/>
+  <rect x="606" y="548" width="250" height="94" rx="22" fill="#0F172A" fill-opacity="0.9"/>
+  <rect x="636" y="581" width="190" height="12" rx="6" fill="#E6D3B8"/>
+  <rect x="348" y="580" width="170" height="12" rx="6" fill="#D9E7EF"/>
+  <rect x="210" y="722" width="780" height="18" rx="9" fill="#D07B44" fill-opacity="0.65"/>
+  <rect x="210" y="752" width="780" height="56" rx="28" fill="#E8D9C5"/>
+  <text x="150" y="835" fill="#0F172A" fill-opacity="0.72" font-family="Arial, sans-serif" font-size="40" font-weight="700">
+    AFTER
+  </text>
+</svg>
